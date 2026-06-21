@@ -1,0 +1,422 @@
+[
+{
+"ID": 1,
+"CauHoi": "Đại diện là việc cá nhân hoặc pháp nhân nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác để xác lập, thực hiện giao dịch dân sự.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 134 Bộ luật Dân sự năm 2015 xác định đại diện là việc cá nhân hoặc pháp nhân, gọi chung là người đại diện, nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác, gọi là người được đại diện, để xác lập, thực hiện giao dịch dân sự. Điểm cốt lõi của đại diện là người đại diện không hành động cho chính mình mà hành động nhân danh người được đại diện, làm phát sinh hậu quả pháp lý đối với người được đại diện trong phạm vi đại diện."
+},
+{
+"ID": 2,
+"CauHoi": "Khi tham gia giao dịch với người thứ ba, người đại diện xác lập giao dịch nhân danh chính mình, sau đó chuyển giao quyền và nghĩa vụ phát sinh cho người được đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Người đại diện phải nhân danh người được đại diện ngay khi xác lập, thực hiện giao dịch. Đây là dấu hiệu phân biệt đại diện với trường hợp một người giao dịch nhân danh chính mình rồi sau đó chuyển giao quyền hoặc nghĩa vụ cho người khác. Nếu người thực hiện giao dịch không thể hiện việc nhân danh người được đại diện thì về nguyên tắc, quyền và nghĩa vụ phát sinh trước hết đối với chính người đã giao dịch."
+},
+{
+"ID": 3,
+"CauHoi": "Giao dịch dân sự do người đại diện xác lập, thực hiện đúng phạm vi đại diện làm phát sinh quyền và nghĩa vụ trực tiếp đối với người được đại diện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Theo khoản 1 Điều 139 Bộ luật Dân sự năm 2015, giao dịch dân sự do người đại diện xác lập, thực hiện với người thứ ba phù hợp với phạm vi đại diện làm phát sinh quyền, nghĩa vụ đối với người được đại diện. Người đại diện chỉ là người trực tiếp thực hiện hành vi pháp lý, còn người được đại diện mới là chủ thể gánh chịu hậu quả pháp lý cuối cùng của giao dịch."
+},
+{
+"ID": 4,
+"CauHoi": "Trong quan hệ với người thứ ba, người đại diện luôn là chủ thể cuối cùng được hưởng quyền và phải thực hiện nghĩa vụ phát sinh từ giao dịch đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Nếu giao dịch được xác lập đúng thẩm quyền và đúng phạm vi đại diện thì người được đại diện mới là chủ thể được hưởng quyền và phải thực hiện nghĩa vụ. Người đại diện không trở thành bên có quyền, nghĩa vụ cuối cùng chỉ vì họ là người trực tiếp giao kết. Người đại diện chỉ có thể có quyền, nghĩa vụ riêng đối với người được đại diện theo quan hệ nội bộ, chẳng hạn quyền được thanh toán chi phí hoặc nhận thù lao theo thỏa thuận."
+},
+{
+"ID": 5,
+"CauHoi": "Nội dung của đại diện chỉ có thể là việc giao kết hợp đồng dân sự, không bao gồm việc thực hiện các quyền và nghĩa vụ dân sự khác.",
+"DapAnDung": "Sai",
+"GiaiThich": "Nội dung đại diện không chỉ giới hạn ở giao kết hợp đồng. Người đại diện còn có thể thực hiện những công việc như quản lý, bảo quản tài sản, thực hiện nghĩa vụ tài sản, tham gia tố tụng hoặc thực hiện các quyền dân sự khác trong phạm vi được pháp luật hoặc việc ủy quyền cho phép. Tuy nhiên, một số quyền gắn chặt với nhân thân của chủ thể thì không được thực hiện thông qua đại diện."
+},
+{
+"ID": 6,
+"CauHoi": "Quan hệ đại diện thường làm phát sinh đồng thời quan hệ bên trong giữa người đại diện với người được đại diện và quan hệ bên ngoài giữa người đại diện với người thứ ba.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Quan hệ bên trong xác định căn cứ đại diện, quyền, nghĩa vụ, phạm vi, thời hạn và trách nhiệm giữa người đại diện với người được đại diện. Quan hệ bên ngoài hình thành khi người đại diện nhân danh người được đại diện giao dịch với người thứ ba. Hậu quả pháp lý đối với người được đại diện phụ thuộc vào việc người đại diện có hành động đúng phạm vi và thẩm quyền hay không."
+},
+{
+"ID": 7,
+"CauHoi": "Chỉ cá nhân mới có thể trở thành người đại diện; pháp nhân không thể đại diện cho chủ thể khác.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 134 và Điều 138 Bộ luật Dân sự năm 2015 đều thừa nhận người đại diện có thể là cá nhân hoặc pháp nhân. Do đó, một pháp nhân có thể được một cá nhân hoặc pháp nhân khác ủy quyền để xác lập, thực hiện giao dịch dân sự, miễn là pháp nhân có năng lực pháp luật dân sự phù hợp với nội dung công việc đại diện."
+},
+{
+"ID": 8,
+"CauHoi": "Người đại diện phải có năng lực pháp luật dân sự và năng lực hành vi dân sự phù hợp với giao dịch được xác lập, thực hiện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 3 Điều 134 Bộ luật Dân sự năm 2015 yêu cầu người đại diện phải có năng lực pháp luật dân sự và năng lực hành vi dân sự phù hợp với giao dịch dân sự được xác lập, thực hiện. Điều kiện này nhằm bảo đảm người đại diện có khả năng nhận thức, làm chủ hành vi và có tư cách pháp lý cần thiết để thực hiện công việc đại diện."
+},
+{
+"ID": 9,
+"CauHoi": "Người được đại diện bắt buộc phải là người có đầy đủ năng lực hành vi dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Người được đại diện có thể là người có đầy đủ năng lực hành vi dân sự nhưng tự nguyện ủy quyền cho người khác. Họ cũng có thể là người chưa thành niên, người mất năng lực hành vi dân sự, người bị hạn chế năng lực hành vi dân sự hoặc người có khó khăn trong nhận thức, làm chủ hành vi. Trong những trường hợp sau, việc đại diện thường được xác lập theo quy định pháp luật hoặc quyết định của cơ quan có thẩm quyền."
+},
+{
+"ID": 10,
+"CauHoi": "Cá nhân có thể ủy quyền cho người khác thực hiện thay mình mọi giao dịch dân sự, kể cả những giao dịch mà pháp luật buộc cá nhân phải tự mình xác lập.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 134 Bộ luật Dân sự năm 2015 cho phép cá nhân, pháp nhân xác lập, thực hiện giao dịch thông qua người đại diện, nhưng loại trừ trường hợp pháp luật quy định họ phải tự mình xác lập, thực hiện giao dịch đó. Chẳng hạn, việc lập di chúc là hành vi thể hiện ý chí nhân thân của người lập di chúc nên không thể ủy quyền cho người khác lập thay."
+},
+{
+"ID": 11,
+"CauHoi": "Quan hệ đại diện chỉ có thể được xác lập theo pháp luật hoặc theo hợp đồng ủy quyền.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 135 Bộ luật Dân sự năm 2015 quy định quyền đại diện có thể được xác lập theo ủy quyền giữa người được đại diện và người đại diện, theo quyết định của cơ quan nhà nước có thẩm quyền, theo điều lệ của pháp nhân hoặc theo quy định của pháp luật. Vì vậy, căn cứ phát sinh đại diện không chỉ có pháp luật và hợp đồng ủy quyền."
+},
+{
+"ID": 12,
+"CauHoi": "Đại diện theo pháp luật có thể được xác lập theo quy định của pháp luật, theo quyết định của cơ quan nhà nước có thẩm quyền hoặc theo điều lệ của pháp nhân.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 135 Bộ luật Dân sự năm 2015 ghi nhận ba nhóm căn cứ của đại diện theo pháp luật. Trong đó, pháp luật có thể trực tiếp chỉ định người đại diện; cơ quan có thẩm quyền có thể ra quyết định cử người đại diện; hoặc điều lệ của pháp nhân có thể xác định chức danh, số lượng và thẩm quyền của người đại diện theo pháp luật."
+},
+{
+"ID": 13,
+"CauHoi": "Cha, mẹ là người đại diện theo pháp luật của con chưa thành niên và phải đăng ký đại diện thì mới được nhân danh con tham gia giao dịch dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 1 Điều 136 Bộ luật Dân sự năm 2015 quy định cha, mẹ là người đại diện theo pháp luật của con chưa thành niên. Quyền đại diện này phát sinh trực tiếp từ quan hệ cha, mẹ và con theo quy định pháp luật, không phụ thuộc vào thủ tục đăng ký đại diện. Tuy nhiên, cha, mẹ phải thực hiện việc đại diện vì lợi ích của con và tuân thủ các giới hạn do pháp luật quy định."
+},
+{
+"ID": 14,
+"CauHoi": "Người giám hộ là người đại diện theo pháp luật của người được giám hộ trong phạm vi pháp luật về giám hộ quy định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 136 Bộ luật Dân sự năm 2015 xác định người giám hộ là người đại diện theo pháp luật của người được giám hộ. Khác với quyền đại diện đương nhiên của cha, mẹ đối với con chưa thành niên, việc giám hộ còn phải được xác định, đăng ký hoặc công nhận theo các quy định về giám hộ và hộ tịch."
+},
+{
+"ID": 15,
+"CauHoi": "Tòa án không có quyền chỉ định người đại diện cho cá nhân vì người đại diện của cá nhân chỉ có thể là cha, mẹ hoặc người giám hộ.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 và khoản 4 Điều 136 Bộ luật Dân sự năm 2015 cho phép Tòa án chỉ định người đại diện trong những trường hợp không xác định được người đại diện, người giám hộ hoặc đối với người bị hạn chế năng lực hành vi dân sự. Pháp luật tố tụng cũng cho phép cơ quan tiến hành tố tụng chỉ định người đại diện trong một số trường hợp cần thiết để bảo vệ quyền, lợi ích hợp pháp của đương sự."
+},
+{
+"ID": 16,
+"CauHoi": "Mỗi pháp nhân chỉ được có duy nhất một người đại diện theo pháp luật.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 137 Bộ luật Dân sự năm 2015 cho phép một pháp nhân có thể có nhiều người đại diện theo pháp luật. Điều lệ hoặc pháp luật chuyên ngành phải xác định cụ thể số lượng người đại diện, chức danh, phạm vi quyền đại diện và cách thức phân chia thẩm quyền giữa những người này."
+},
+{
+"ID": 17,
+"CauHoi": "Người giữ chức danh do điều lệ của pháp nhân quy định có thể trở thành người đại diện theo pháp luật của pháp nhân.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điểm a khoản 1 Điều 137 Bộ luật Dân sự năm 2015 xác định người được pháp nhân chỉ định theo điều lệ là một trong các chủ thể có thể trở thành người đại diện theo pháp luật. Ví dụ, điều lệ công ty có thể quy định Chủ tịch Hội đồng quản trị, Tổng giám đốc hoặc cả hai chức danh là người đại diện theo pháp luật."
+},
+{
+"ID": 18,
+"CauHoi": "Đại diện theo ủy quyền được xác lập trên cơ sở ý chí của người ủy quyền và người được ủy quyền, thay vì phát sinh trực tiếp từ quy định pháp luật.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Đại diện theo ủy quyền phát sinh từ sự thỏa thuận hoặc sự thể hiện ý chí ủy quyền hợp pháp của các chủ thể. Phạm vi, thời hạn, quyền và nghĩa vụ của người đại diện theo ủy quyền chủ yếu được xác định trong hợp đồng ủy quyền hoặc văn bản ủy quyền. Đây là điểm khác cơ bản so với đại diện theo pháp luật."
+},
+{
+"ID": 19,
+"CauHoi": "Pháp nhân có thể được ủy quyền làm người đại diện cho một cá nhân hoặc một pháp nhân khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 138 Bộ luật Dân sự năm 2015 cho phép cá nhân, pháp nhân ủy quyền cho cá nhân hoặc pháp nhân khác xác lập, thực hiện giao dịch dân sự. Vì vậy, người được ủy quyền không nhất thiết phải là cá nhân. Pháp nhân nhận ủy quyền phải có năng lực pháp luật dân sự phù hợp với nội dung công việc được giao."
+},
+{
+"ID": 20,
+"CauHoi": "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tuyệt đối không được làm người đại diện theo ủy quyền.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 Điều 138 Bộ luật Dân sự năm 2015 cho phép người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi làm người đại diện theo ủy quyền. Ngoại lệ là những giao dịch mà pháp luật quy định phải do người từ đủ mười tám tuổi trở lên xác lập, thực hiện. Vì vậy, phải xem xét tính chất cụ thể của giao dịch được ủy quyền."
+},
+{
+"ID": 21,
+"CauHoi": "Các thành viên hộ gia đình, tổ hợp tác hoặc tổ chức khác không có tư cách pháp nhân có thể thỏa thuận cử một cá nhân hoặc pháp nhân đại diện cho mình.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 138 Bộ luật Dân sự năm 2015 cho phép thành viên của hộ gia đình, tổ hợp tác hoặc tổ chức khác không có tư cách pháp nhân thỏa thuận cử cá nhân hoặc pháp nhân khác đại diện. Người được cử chỉ được hành động trong phạm vi mà các thành viên đã thống nhất và phải bảo đảm quyền, lợi ích của các thành viên được đại diện."
+},
+{
+"ID": 22,
+"CauHoi": "Trong hợp đồng ủy quyền, bên ủy quyền luôn có nghĩa vụ trả thù lao cho bên được ủy quyền.",
+"DapAnDung": "Sai",
+"GiaiThich": "Theo Điều 562 Bộ luật Dân sự năm 2015, bên được ủy quyền có nghĩa vụ thực hiện công việc nhân danh bên ủy quyền; bên ủy quyền chỉ phải trả thù lao nếu các bên có thỏa thuận hoặc pháp luật có quy định. Như vậy, hợp đồng ủy quyền có thể có thù lao hoặc không có thù lao."
+},
+{
+"ID": 23,
+"CauHoi": "Phạm vi đại diện theo pháp luật chỉ được xác định theo quy định của Bộ luật Dân sự, không thể được xác định trong điều lệ của pháp nhân hoặc quyết định của cơ quan có thẩm quyền.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 1 Điều 141 Bộ luật Dân sự năm 2015 quy định phạm vi đại diện có thể được xác định theo quyết định của cơ quan có thẩm quyền, điều lệ của pháp nhân, nội dung ủy quyền hoặc quy định của pháp luật. Vì vậy, điều lệ và quyết định chỉ định người đại diện đều có thể là căn cứ trực tiếp xác định giới hạn quyền đại diện."
+},
+{
+"ID": 24,
+"CauHoi": "Người đại diện theo ủy quyền được thực hiện mọi giao dịch vì lợi ích của người ủy quyền, kể cả khi nội dung ủy quyền chỉ giới hạn ở một công việc cụ thể.",
+"DapAnDung": "Sai",
+"GiaiThich": "Phạm vi đại diện theo ủy quyền được xác định theo nội dung của hợp đồng hoặc văn bản ủy quyền. Người đại diện chỉ được thực hiện những hành vi nằm trong phạm vi đó và những hành vi cần thiết để đạt được mục đích đại diện. Việc tự ý thực hiện công việc khác có thể bị coi là hành vi vượt quá phạm vi đại diện."
+},
+{
+"ID": 25,
+"CauHoi": "Nếu không xác định cụ thể được phạm vi đại diện theo pháp luật thì người đại diện theo pháp luật có quyền xác lập, thực hiện mọi giao dịch dân sự vì lợi ích của người được đại diện, trừ trường hợp pháp luật có quy định khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 141 Bộ luật Dân sự năm 2015 quy định nguyên tắc này nhằm tránh tình trạng không thể thực hiện việc đại diện do thiếu quy định chi tiết về phạm vi. Tuy nhiên, người đại diện vẫn phải hành động vì lợi ích của người được đại diện và phải tuân thủ những hạn chế đặc biệt do pháp luật quy định."
+},
+{
+"ID": 26,
+"CauHoi": "Một cá nhân có thể đồng thời đại diện cho nhiều người trong cùng một giao dịch, kể cả khi lợi ích của những người được đại diện đối lập trực tiếp với nhau.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 Điều 141 Bộ luật Dân sự năm 2015 cho phép một cá nhân hoặc pháp nhân đại diện cho nhiều cá nhân, pháp nhân khác nhau. Tuy nhiên, người đại diện không được nhân danh người được đại diện để giao dịch với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện, trừ trường hợp pháp luật có quy định khác. Quy định này nhằm ngăn ngừa xung đột lợi ích."
+},
+{
+"ID": 27,
+"CauHoi": "Người đại diện có nghĩa vụ thông báo cho bên giao dịch biết về phạm vi đại diện của mình.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 4 Điều 141 Bộ luật Dân sự năm 2015 đặt ra nghĩa vụ thông báo phạm vi đại diện cho bên giao dịch. Việc thông báo giúp người thứ ba biết người đại diện được quyền thực hiện những hành vi nào, từ đó chủ động kiểm tra giấy ủy quyền, điều lệ, quyết định chỉ định hoặc căn cứ pháp lý có liên quan."
+},
+{
+"ID": 28,
+"CauHoi": "Người đại diện chỉ được thực hiện chính xác hành vi được ghi trong văn bản đại diện và không được thực hiện những công việc phụ trợ cần thiết để hoàn thành việc đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 139 Bộ luật Dân sự năm 2015 cho phép người đại diện thực hiện các hành vi cần thiết để đạt được mục đích của việc đại diện. Chẳng hạn, được ủy quyền bán nhà có thể bao gồm việc liên hệ tổ chức công chứng, cung cấp hồ sơ hoặc thực hiện thủ tục cần thiết, nếu các hành vi này phục vụ trực tiếp cho việc bán nhà và không bị loại trừ trong nội dung ủy quyền."
+},
+{
+"ID": 29,
+"CauHoi": "Nếu người đại diện biết hoặc phải biết giao dịch được xác lập do nhầm lẫn, lừa dối, đe dọa hoặc cưỡng ép mà vẫn xác lập thì trong mọi trường hợp giao dịch vẫn làm phát sinh quyền và nghĩa vụ đối với người được đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 Điều 139 Bộ luật Dân sự năm 2015 quy định trong trường hợp người đại diện biết hoặc phải biết việc xác lập giao dịch do nhầm lẫn, bị lừa dối, đe dọa hoặc cưỡng ép mà vẫn thực hiện thì giao dịch không làm phát sinh quyền, nghĩa vụ đối với người được đại diện. Ngoại lệ là người được đại diện biết hoặc phải biết về tình trạng đó mà không phản đối."
+},
+{
+"ID": 30,
+"CauHoi": "Nếu quyền đại diện gắn với một giao dịch dân sự cụ thể nhưng không xác định thời hạn đại diện thì thời hạn đại diện chấm dứt khi giao dịch đó được hoàn thành.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điểm a khoản 2 Điều 140 Bộ luật Dân sự năm 2015 quy định nếu không xác định được thời hạn đại diện mà quyền đại diện gắn với một giao dịch dân sự cụ thể thì thời hạn đại diện được tính đến thời điểm chấm dứt giao dịch đó. Cách xác định này bảo đảm quyền đại diện tồn tại đủ lâu để hoàn thành mục đích đã đặt ra."
+},
+{
+"ID": 31,
+"CauHoi": "Nếu không xác định thời hạn đại diện và quyền đại diện không gắn với một giao dịch cụ thể thì quyền đại diện tồn tại vô thời hạn.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điểm b khoản 2 Điều 140 Bộ luật Dân sự năm 2015 quy định trong trường hợp này thời hạn đại diện là một năm, kể từ thời điểm phát sinh quyền đại diện. Sau khi hết một năm, nếu các bên muốn tiếp tục quan hệ đại diện thì phải gia hạn hoặc xác lập căn cứ đại diện mới."
+},
+{
+"ID": 32,
+"CauHoi": "Đại diện theo pháp luật của cá nhân có thể chấm dứt khi người được đại diện thành niên hoặc khi năng lực hành vi dân sự của họ được khôi phục.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 3 Điều 140 Bộ luật Dân sự năm 2015 quy định đại diện theo pháp luật của cá nhân chấm dứt khi người được đại diện đã thành niên hoặc năng lực hành vi dân sự đã được khôi phục. Khi đó, cá nhân có thể tự mình xác lập, thực hiện giao dịch và không còn cần người khác đại diện theo căn cứ cũ."
+},
+{
+"ID": 33,
+"CauHoi": "Đại diện theo ủy quyền không thể chấm dứt trước thời hạn nếu công việc được ủy quyền chưa hoàn thành.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 4 Điều 140 Bộ luật Dân sự năm 2015 ghi nhận nhiều căn cứ chấm dứt đại diện theo ủy quyền như theo thỏa thuận, hết thời hạn, công việc hoàn thành, một bên đơn phương chấm dứt, một bên chết hoặc pháp nhân chấm dứt tồn tại. Điều 569 còn cho phép các bên đơn phương chấm dứt hợp đồng ủy quyền theo những điều kiện luật định."
+},
+{
+"ID": 34,
+"CauHoi": "Giao dịch do người không có quyền đại diện xác lập không bao giờ làm phát sinh quyền và nghĩa vụ đối với người được đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 142 Bộ luật Dân sự năm 2015 quy định giao dịch do người không có quyền đại diện xác lập vẫn có thể làm phát sinh quyền, nghĩa vụ đối với người được đại diện nếu người này công nhận giao dịch, biết mà không phản đối trong thời hạn hợp lý hoặc có lỗi làm cho người giao dịch không biết và không thể biết việc không có quyền đại diện. Đây là các trường hợp giao dịch được người được đại diện chấp nhận trực tiếp hoặc gián tiếp."
+},
+{
+"ID": 35,
+"CauHoi": "Khi người đại diện vượt quá phạm vi đại diện thì toàn bộ giao dịch đương nhiên không làm phát sinh quyền và nghĩa vụ đối với người được đại diện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Theo Điều 143 Bộ luật Dân sự năm 2015, về nguyên tắc chỉ phần giao dịch vượt quá phạm vi đại diện không làm phát sinh quyền, nghĩa vụ đối với người được đại diện. Phần nằm trong phạm vi đại diện vẫn có giá trị nếu có thể tách biệt. Phần vượt quá cũng có thể ràng buộc người được đại diện nếu họ công nhận, biết mà không phản đối trong thời hạn hợp lý hoặc có lỗi làm người thứ ba không biết việc vượt quá phạm vi."
+},
+{
+"ID": 36,
+"CauHoi": "Thời hạn là một khoảng thời gian được xác định từ thời điểm này đến thời điểm khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 144 Bộ luật Dân sự năm 2015 xác định thời hạn là một khoảng thời gian được xác định từ thời điểm này đến thời điểm khác. Thời hạn có điểm bắt đầu và điểm kết thúc, được sử dụng để xác định thời điểm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ hoặc trách nhiệm dân sự."
+},
+{
+"ID": 37,
+"CauHoi": "Căn cứ vào nguồn gốc xác lập, thời hạn có thể được chia thành thời hạn do pháp luật quy định và thời hạn do các chủ thể thỏa thuận.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Thời hạn do pháp luật quy định có tính bắt buộc và các chủ thể không được tự ý thay đổi, trừ trường hợp pháp luật cho phép. Thời hạn do các chủ thể xác định phát sinh từ sự thỏa thuận, chẳng hạn thời hạn vay, thuê tài sản, giao hàng hoặc thực hiện một công việc trong hợp đồng."
+},
+{
+"ID": 38,
+"CauHoi": "Các bên có quyền thỏa thuận rút ngắn hoặc kéo dài mọi thời hạn do pháp luật quy định.",
+"DapAnDung": "Sai",
+"GiaiThich": "Thời hạn luật định được pháp luật ấn định để áp dụng bắt buộc đối với các chủ thể, nên về nguyên tắc các bên không được tự ý sửa đổi. Chỉ khi chính quy định pháp luật cho phép thỏa thuận khác thì các bên mới có thể thay đổi. Việc tùy ý thay đổi một thời hạn bắt buộc không làm thay đổi hậu quả pháp lý do luật quy định."
+},
+{
+"ID": 39,
+"CauHoi": "Thời hạn không xác định là thời hạn mà pháp luật hoặc các bên chỉ quy định tương đối bằng các cụm từ như kịp thời, trong thời gian hợp lý hoặc khi có yêu cầu.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khác với thời hạn xác định có thời điểm bắt đầu và kết thúc cụ thể, thời hạn không xác định được mô tả bằng tiêu chí tương đối. Khi có tranh chấp, thời hạn hợp lý phải được đánh giá căn cứ vào tính chất công việc, điều kiện thực tế, tập quán và yêu cầu thiện chí, trung thực trong quan hệ dân sự."
+},
+{
+"ID": 40,
+"CauHoi": "Khi thời hạn được xác định bằng phút hoặc giờ thì thời hạn bắt đầu từ thời điểm đã được xác định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 147 Bộ luật Dân sự năm 2015 quy định thời hạn được xác định bằng phút hoặc giờ bắt đầu từ thời điểm đã được xác định. Ví dụ, các bên thỏa thuận thực hiện dịch vụ trong hai giờ kể từ 8 giờ thì thời hạn bắt đầu ngay từ 8 giờ 00 phút, không phải từ giờ tiếp theo."
+},
+{
+"ID": 41,
+"CauHoi": "Khi thời hạn được xác định bằng ngày, tuần, tháng hoặc năm thì ngày đầu tiên của thời hạn luôn được tính vào thời hạn.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 147 Bộ luật Dân sự năm 2015 quy định ngày đầu tiên của thời hạn không được tính mà thời hạn bắt đầu từ ngày tiếp theo liền kề ngày được xác định. Ví dụ, hợp đồng được giao kết ngày 1 tháng 2 và quy định thời hạn hai năm thì thời hạn bắt đầu từ 0 giờ ngày 2 tháng 2."
+},
+{
+"ID": 42,
+"CauHoi": "Khi thời hạn bắt đầu bằng một sự kiện thì ngày xảy ra sự kiện được tính là ngày đầu tiên của thời hạn.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 Điều 147 Bộ luật Dân sự năm 2015 quy định ngày xảy ra sự kiện không được tính vào thời hạn. Thời hạn bắt đầu từ ngày tiếp theo liền kề ngày xảy ra sự kiện. Chẳng hạn, thời hạn thuê ba tháng tính từ ngày nhận hàng ngày 10 tháng 3 thì bắt đầu từ ngày 11 tháng 3."
+},
+{
+"ID": 43,
+"CauHoi": "Thời hạn tính bằng ngày kết thúc vào thời điểm kết thúc ngày cuối cùng của thời hạn.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 và khoản 6 Điều 148 Bộ luật Dân sự năm 2015 quy định thời hạn tính bằng ngày kết thúc tại thời điểm kết thúc ngày cuối cùng, tức là lúc 24 giờ của ngày đó. Vì vậy, chủ thể vẫn có thể thực hiện quyền hoặc nghĩa vụ trong toàn bộ ngày cuối cùng, trừ trường hợp có thỏa thuận hoặc quy định khác."
+},
+{
+"ID": 44,
+"CauHoi": "Thời hạn tính bằng tuần kết thúc vào ngày có cùng tên với ngày bắt đầu của tuần cuối cùng.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 148 Bộ luật Dân sự năm 2015 quy định thời hạn tính bằng tuần kết thúc tại thời điểm kết thúc ngày tương ứng của tuần cuối cùng. Ví dụ, thời hạn hai tuần bắt đầu vào thứ sáu thì kết thúc vào lúc 24 giờ của ngày thứ sáu thuộc tuần cuối cùng."
+},
+{
+"ID": 45,
+"CauHoi": "Nếu thời hạn tính bằng tháng mà tháng cuối cùng không có ngày tương ứng thì thời hạn được kéo dài sang ngày đầu tiên của tháng tiếp theo.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 3 Điều 148 Bộ luật Dân sự năm 2015 quy định thời hạn kết thúc vào ngày cuối cùng của tháng cuối nếu tháng đó không có ngày tương ứng. Ví dụ, thời hạn ba tháng tính theo ngày tương ứng với ngày 30 tháng 11 mà tháng cuối là tháng 2 thì thời hạn kết thúc vào ngày cuối cùng của tháng 2, không chuyển sang tháng 3."
+},
+{
+"ID": 46,
+"CauHoi": "Thời hạn tính bằng năm kết thúc vào thời điểm kết thúc ngày, tháng tương ứng của năm cuối cùng.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 4 Điều 148 Bộ luật Dân sự năm 2015 lấy ngày và tháng tương ứng của năm cuối làm mốc kết thúc. Ví dụ, thời hạn hai năm có mốc tương ứng ngày 15 tháng 6 thì kết thúc lúc 24 giờ ngày 15 tháng 6 của năm cuối cùng, trừ trường hợp pháp luật hoặc các bên có quy định khác."
+},
+{
+"ID": 47,
+"CauHoi": "Nếu ngày cuối cùng của thời hạn là ngày nghỉ cuối tuần hoặc ngày nghỉ lễ thì thời hạn vẫn kết thúc vào chính ngày nghỉ đó.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 5 Điều 148 Bộ luật Dân sự năm 2015 quy định nếu ngày cuối cùng của thời hạn là ngày nghỉ cuối tuần hoặc ngày nghỉ lễ thì thời hạn kết thúc vào thời điểm kết thúc ngày làm việc tiếp theo. Quy định này tạo điều kiện để chủ thể có thể thực hiện quyền, nghĩa vụ tại cơ quan, tổ chức chỉ làm việc trong ngày làm việc."
+},
+{
+"ID": 48,
+"CauHoi": "Thời hạn bắt buộc phải được tính theo dương lịch và các bên không thể thỏa thuận tính theo âm lịch.",
+"DapAnDung": "Sai",
+"GiaiThich": "Các bên có thể thỏa thuận tính thời hạn theo dương lịch hoặc âm lịch. Nếu các bên không có thỏa thuận thì thời hạn được tính theo dương lịch. Việc thỏa thuận theo âm lịch phải đủ rõ ràng để xác định chính xác ngày bắt đầu và ngày kết thúc của thời hạn."
+},
+{
+"ID": 49,
+"CauHoi": "Khi các bên thỏa thuận một năm, nửa năm, một tháng, nửa tháng, một tuần, một ngày, một giờ hoặc một phút mà khoảng thời gian diễn ra không liền nhau thì một năm được tính là 365 ngày và nửa tháng được tính là 15 ngày.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 146 Bộ luật Dân sự năm 2015 quy định trong trường hợp đặc biệt này: một năm là 365 ngày, nửa năm là sáu tháng, một tháng là 30 ngày, nửa tháng là 15 ngày, một tuần là bảy ngày, một ngày là 24 giờ, một giờ là 60 phút và một phút là 60 giây. Cách quy đổi giúp xác định thống nhất thời hạn khi các khoảng thời gian không diễn ra liên tục."
+},
+{
+"ID": 50,
+"CauHoi": "Theo quy tắc tính thời hạn, giữa tháng được xác định là ngày 15, giữa năm được xác định là ngày 30 tháng 6 và cuối năm được xác định là ngày 31 tháng 12.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 146 Bộ luật Dân sự năm 2015 quy định đầu tháng là ngày đầu tiên, giữa tháng là ngày 15, cuối tháng là ngày cuối cùng của tháng; đầu năm là ngày 1 tháng 1, giữa năm là ngày 30 tháng 6 và cuối năm là ngày 31 tháng 12. Nếu ngày kết thúc rơi vào ngày nghỉ thì áp dụng quy tắc chuyển sang ngày làm việc tiếp theo."
+},
+{
+"ID": 51,
+"CauHoi": "Thời hiệu là thời hạn do pháp luật quy định mà khi kết thúc thời hạn đó thì phát sinh hậu quả pháp lý đối với chủ thể theo điều kiện luật định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 149 Bộ luật Dân sự năm 2015 đưa ra định nghĩa này. Thời hiệu khác thời hạn thông thường ở chỗ thời hiệu do pháp luật quy định và khi kết thúc sẽ làm phát sinh hậu quả pháp lý đặc biệt, như được xác lập quyền, được miễn nghĩa vụ, mất quyền khởi kiện hoặc mất quyền yêu cầu giải quyết việc dân sự."
+},
+{
+"ID": 52,
+"CauHoi": "Do thời hiệu là một loại thời hạn nên các bên có thể thỏa thuận kéo dài hoặc rút ngắn thời hiệu.",
+"DapAnDung": "Sai",
+"GiaiThich": "Thời hiệu là thời hạn do pháp luật ấn định, không phải thời hạn do các bên tự do thỏa thuận. Vì vậy, các bên không thể bằng hợp đồng làm thay đổi thời hiệu mà pháp luật đã quy định. Việc thỏa thuận một thời hạn thực hiện nghĩa vụ không đồng nghĩa với việc các bên được tự xác định thời hiệu khởi kiện."
+},
+{
+"ID": 53,
+"CauHoi": "Tòa án phải tự mình áp dụng thời hiệu trong mọi vụ việc dân sự, kể cả khi không có bên nào yêu cầu.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 2 Điều 149 Bộ luật Dân sự năm 2015 quy định Tòa án chỉ áp dụng thời hiệu theo yêu cầu của một bên hoặc các bên. Yêu cầu áp dụng thời hiệu phải được đưa ra trước khi Tòa án cấp sơ thẩm ra bản án hoặc quyết định giải quyết vụ việc. Nếu không có yêu cầu hợp lệ, Tòa án không được tự động áp dụng thời hiệu."
+},
+{
+"ID": 54,
+"CauHoi": "Người được hưởng lợi từ việc áp dụng thời hiệu có quyền từ chối áp dụng thời hiệu, trừ trường hợp việc từ chối nhằm trốn tránh thực hiện nghĩa vụ.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 149 Bộ luật Dân sự năm 2015 tôn trọng quyền tự định đoạt của người được hưởng lợi từ thời hiệu. Tuy nhiên, việc từ chối không được sử dụng như một phương tiện để trốn tránh nghĩa vụ đối với người khác. Nếu mục đích của việc từ chối là gian lận hoặc né tránh trách nhiệm thì sự từ chối không được pháp luật bảo vệ."
+},
+{
+"ID": 55,
+"CauHoi": "Bộ luật Dân sự năm 2015 chỉ quy định hai loại thời hiệu là thời hiệu khởi kiện và thời hiệu yêu cầu giải quyết việc dân sự.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 150 Bộ luật Dân sự năm 2015 quy định bốn loại thời hiệu: thời hiệu hưởng quyền dân sự, thời hiệu miễn trừ nghĩa vụ dân sự, thời hiệu khởi kiện và thời hiệu yêu cầu giải quyết việc dân sự. Mỗi loại dẫn đến một hậu quả pháp lý khác nhau khi thời gian luật định kết thúc."
+},
+{
+"ID": 56,
+"CauHoi": "Thời hiệu hưởng quyền dân sự là thời hạn mà khi kết thúc, chủ thể được hưởng quyền dân sự theo điều kiện do pháp luật quy định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 1 Điều 150 Bộ luật Dân sự năm 2015 quy định thời hiệu hưởng quyền dân sự làm phát sinh một quyền cho chủ thể sau khi thời gian luật định kết thúc. Ví dụ điển hình là người chiếm hữu tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục và công khai có thể được xác lập quyền sở hữu sau thời hạn luật định nếu đáp ứng đủ điều kiện."
+},
+{
+"ID": 57,
+"CauHoi": "Thời hiệu miễn trừ nghĩa vụ dân sự là thời hạn mà khi kết thúc, người có nghĩa vụ được miễn việc thực hiện nghĩa vụ theo điều kiện do pháp luật quy định.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 150 Bộ luật Dân sự năm 2015 xác định hậu quả của thời hiệu này là giải trừ nghĩa vụ dân sự. Việc miễn nghĩa vụ chỉ phát sinh nếu có quy định pháp luật cụ thể và đáp ứng đầy đủ điều kiện luật định; không phải cứ một nghĩa vụ tồn tại lâu thì đương nhiên được miễn."
+},
+{
+"ID": 58,
+"CauHoi": "Thời hiệu khởi kiện và thời hiệu yêu cầu giải quyết việc dân sự hoàn toàn giống nhau vì đều liên quan đến việc yêu cầu Tòa án giải quyết.",
+"DapAnDung": "Sai",
+"GiaiThich": "Thời hiệu khởi kiện áp dụng đối với quyền yêu cầu Tòa án giải quyết vụ án dân sự nhằm bảo vệ quyền, lợi ích hợp pháp bị xâm phạm. Thời hiệu yêu cầu giải quyết việc dân sự áp dụng đối với yêu cầu Tòa án công nhận hoặc không công nhận một sự kiện pháp lý, quyền dân sự hoặc lợi ích công cộng trong thủ tục việc dân sự. Đối tượng và tính chất của hai thủ tục không giống nhau."
+},
+{
+"ID": 59,
+"CauHoi": "Thời hiệu được tính từ thời điểm bắt đầu ngày đầu tiên và chấm dứt tại thời điểm kết thúc ngày cuối cùng của thời hiệu.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 151 Bộ luật Dân sự năm 2015 quy định đơn vị tối thiểu để tính thời hiệu là ngày. Khác với một số thời hạn thông thường không tính ngày đầu tiên, thời hiệu được tính ngay từ thời điểm bắt đầu ngày đầu tiên và kết thúc lúc 24 giờ của ngày cuối cùng."
+},
+{
+"ID": 60,
+"CauHoi": "Quyền dân sự theo thời hiệu hưởng quyền phát sinh ngay khi thời hiệu bắt đầu được tính.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 152 Bộ luật Dân sự năm 2015 quy định khi pháp luật cho phép hưởng quyền hoặc miễn trừ nghĩa vụ theo thời hiệu thì hậu quả pháp lý chỉ phát sinh sau khi thời hiệu kết thúc. Trong suốt khoảng thời gian thời hiệu đang diễn ra, chủ thể chưa được coi là đã xác lập quyền hoặc đã được miễn nghĩa vụ."
+},
+{
+"ID": 61,
+"CauHoi": "Thời hiệu hưởng quyền dân sự và thời hiệu miễn trừ nghĩa vụ dân sự phải được tính liên tục; nếu có sự kiện làm gián đoạn thì thời hiệu được tính lại từ đầu sau khi sự kiện chấm dứt.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 153 Bộ luật Dân sự năm 2015 yêu cầu hai loại thời hiệu này được tính liên tục từ khi bắt đầu đến khi kết thúc. Nếu xảy ra sự kiện làm gián đoạn thì thời gian đã trôi qua trước đó không được cộng tiếp mà thời hiệu phải được tính lại từ đầu sau khi sự kiện làm gián đoạn chấm dứt."
+},
+{
+"ID": 62,
+"CauHoi": "Thời hiệu khởi kiện vụ án dân sự luôn được tính từ ngày hành vi xâm phạm quyền xảy ra, không phụ thuộc vào việc người có quyền có biết hay không.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 1 Điều 154 Bộ luật Dân sự năm 2015 quy định thời hiệu khởi kiện được tính từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, trừ trường hợp pháp luật có quy định khác. Vì vậy, thời điểm hành vi xảy ra và thời điểm bắt đầu thời hiệu có thể không trùng nhau."
+},
+{
+"ID": 63,
+"CauHoi": "Thời hiệu yêu cầu giải quyết việc dân sự được tính từ ngày phát sinh quyền yêu cầu, trừ trường hợp pháp luật có quy định khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 154 Bộ luật Dân sự năm 2015 lấy ngày phát sinh quyền yêu cầu làm mốc bắt đầu. Ví dụ, nếu pháp luật trao quyền yêu cầu tuyên bố một người mất tích khi đáp ứng đủ điều kiện nhất định thì thời hiệu, nếu có, được tính từ thời điểm quyền yêu cầu đó phát sinh, trừ quy định chuyên biệt khác."
+},
+{
+"ID": 64,
+"CauHoi": "Yêu cầu bảo vệ quyền nhân thân không gắn với tài sản phải tuân theo thời hiệu khởi kiện chung.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 1 Điều 155 Bộ luật Dân sự năm 2015 quy định không áp dụng thời hiệu khởi kiện đối với yêu cầu bảo vệ quyền nhân thân không gắn với tài sản. Các quyền như danh dự, nhân phẩm, uy tín có ý nghĩa đặc biệt và được pháp luật bảo vệ mà không phụ thuộc vào việc đã trôi qua một thời hạn khởi kiện thông thường."
+},
+{
+"ID": 65,
+"CauHoi": "Yêu cầu bảo vệ quyền sở hữu về nguyên tắc không áp dụng thời hiệu khởi kiện, trừ trường hợp Bộ luật Dân sự hoặc luật khác có liên quan quy định khác.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 2 Điều 155 Bộ luật Dân sự năm 2015 loại trừ thời hiệu đối với yêu cầu bảo vệ quyền sở hữu, nhưng vẫn dành chỗ cho những quy định ngoại lệ của pháp luật. Do đó, không thể kết luận mọi tranh chấp có liên quan đến tài sản đều không có thời hiệu; phải xác định yêu cầu cụ thể có thực sự là yêu cầu bảo vệ quyền sở hữu hay không."
+},
+{
+"ID": 66,
+"CauHoi": "Tranh chấp về quyền sử dụng đất theo quy định của Luật Đất đai không áp dụng thời hiệu khởi kiện.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Khoản 3 Điều 155 Bộ luật Dân sự năm 2015 quy định không áp dụng thời hiệu khởi kiện đối với tranh chấp về quyền sử dụng đất theo Luật Đất đai. Tuy nhiên, nếu tranh chấp chỉ liên quan đến một hợp đồng có đối tượng là quyền sử dụng đất thì phải xem xét bản chất yêu cầu để xác định có áp dụng thời hiệu hợp đồng hay không."
+},
+{
+"ID": 67,
+"CauHoi": "Khoảng thời gian xảy ra sự kiện bất khả kháng hoặc trở ngại khách quan làm người có quyền không thể khởi kiện trong thời hiệu vẫn phải được tính vào thời hiệu khởi kiện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khoản 1 Điều 156 Bộ luật Dân sự năm 2015 quy định khoảng thời gian có sự kiện bất khả kháng hoặc trở ngại khách quan làm chủ thể không thể khởi kiện hoặc yêu cầu thì không được tính vào thời hiệu. Sự kiện bất khả kháng phải xảy ra khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết, còn trở ngại khách quan làm chủ thể không thể biết hoặc không thể thực hiện quyền của mình."
+},
+{
+"ID": 68,
+"CauHoi": "Thời gian người có quyền khởi kiện là người chưa thành niên hoặc người mất năng lực hành vi dân sự mà chưa có người đại diện được tính đầy đủ vào thời hiệu khởi kiện.",
+"DapAnDung": "Sai",
+"GiaiThich": "Điều 156 Bộ luật Dân sự năm 2015 quy định thời gian người có quyền là người chưa thành niên, người mất hoặc bị hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi mà chưa có người đại diện thì không tính vào thời hiệu. Quy tắc tương tự còn được áp dụng khi người đại diện chết, chấm dứt tồn tại hoặc vì lý do chính đáng không thể tiếp tục đại diện mà chưa có người thay thế."
+},
+{
+"ID": 69,
+"CauHoi": "Thời hiệu khởi kiện bắt đầu lại khi bên có nghĩa vụ thừa nhận một phần hoặc toàn bộ nghĩa vụ, thực hiện xong một phần nghĩa vụ hoặc các bên tự hòa giải với nhau.",
+"DapAnDung": "Đúng",
+"GiaiThich": "Điều 157 Bộ luật Dân sự năm 2015 quy định ba nhóm sự kiện làm bắt đầu lại thời hiệu khởi kiện: bên có nghĩa vụ thừa nhận một phần hoặc toàn bộ nghĩa vụ; bên có nghĩa vụ thực hiện xong một phần nghĩa vụ; hoặc các bên tự hòa giải với nhau. Các hành vi này thể hiện nghĩa vụ vẫn được thừa nhận hoặc tranh chấp đã được các bên tiếp tục xử lý."
+},
+{
+"ID": 70,
+"CauHoi": "Khi thời hiệu khởi kiện bắt đầu lại, khoảng thời gian đã trôi qua trước sự kiện làm bắt đầu lại vẫn được cộng vào thời hiệu mới.",
+"DapAnDung": "Sai",
+"GiaiThich": "Khi có căn cứ tại Điều 157 Bộ luật Dân sự năm 2015, thời hiệu được tính lại hoàn toàn từ đầu kể từ ngày tiếp theo sau ngày xảy ra sự kiện. Khoảng thời gian đã trôi qua trước đó không được cộng vào thời hiệu mới. Điều này khác với trường hợp thời gian không tính vào thời hiệu theo Điều 156, trong đó thời gian hợp lệ đã trôi qua trước sự kiện vẫn được bảo lưu."
+}
+]
